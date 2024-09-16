@@ -1,0 +1,3487 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Extent Report</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ce8b10435bcbae260c334c0d0c6b61d2c19b6168/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report standard">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">SSO Test Report</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Sep 16, 2024 10:03:27 AM</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('category-view')">
+<a id="nav-category" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-tag"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-tag"></i></a>
+<ul id="tag-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" href="#">SSO_Logout</a><a class="dropdown-item" href="#">SSO_RefreshToken</a><a class="dropdown-item" href="#">SSO_Register</a><a class="dropdown-item" href="#">SSO_Login</a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="1"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatUserCanBeSuccessfullyAuthenticatedWith_ValidIqamaNoAndPassword</p>
+            <p class="text-sm">
+              <span>10:03:28 AM</span> / <span>00:00:03:275</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatUserCanBeSuccessfullyAuthenticatedWith_ValidIqamaNoAndPassword</h5>
+<span class='badge badge-success'>09.16.2024 10:03:28 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:31 AM</span>
+<span class='badge badge-default'>00:00:03:275</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:31 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="2"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatResponseContains_AuthenticationToken_WhenUserIsAuthenticatedSuccessfully</p>
+            <p class="text-sm">
+              <span>10:03:31 AM</span> / <span>00:00:00:027</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatResponseContains_AuthenticationToken_WhenUserIsAuthenticatedSuccessfully</h5>
+<span class='badge badge-success'>09.16.2024 10:03:31 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:31 AM</span>
+<span class='badge badge-default'>00:00:00:027</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:31 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="3"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatAuthenticationFails_WhenLoginWithWrongIqamaNo</p>
+            <p class="text-sm">
+              <span>10:03:31 AM</span> / <span>00:00:00:760</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatAuthenticationFails_WhenLoginWithWrongIqamaNo</h5>
+<span class='badge badge-success'>09.16.2024 10:03:31 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:32 AM</span>
+<span class='badge badge-default'>00:00:00:760</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:32 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="4"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyTheErrorMessage_WhenLoginWithWrongIqamaNo</p>
+            <p class="text-sm">
+              <span>10:03:32 AM</span> / <span>00:00:00:016</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">VerifyTheErrorMessage_WhenLoginWithWrongIqamaNo</h5>
+<span class='badge badge-success'>09.16.2024 10:03:32 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:32 AM</span>
+<span class='badge badge-default'>00:00:00:016</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>10:03:32 AM</td>
+        <td>
+          Test failed: java.lang.AssertionError: expected [Invalid ID Number/password] but found [Padding is invalid and cannot be removed.]
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="5"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatResponseDoesnotContainToken_WhenLoginWithWrongIqamaNo</p>
+            <p class="text-sm">
+              <span>10:03:32 AM</span> / <span>00:00:00:012</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatResponseDoesnotContainToken_WhenLoginWithWrongIqamaNo</h5>
+<span class='badge badge-success'>09.16.2024 10:03:32 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:32 AM</span>
+<span class='badge badge-default'>00:00:00:012</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:32 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="6"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatAuthenticationFails_WhenLoginWithWrongPassword</p>
+            <p class="text-sm">
+              <span>10:03:32 AM</span> / <span>00:00:00:773</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatAuthenticationFails_WhenLoginWithWrongPassword</h5>
+<span class='badge badge-success'>09.16.2024 10:03:32 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:33 AM</span>
+<span class='badge badge-default'>00:00:00:773</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:33 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="7"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyTheErrorMessage_WhenLoginWithWrongPassword</p>
+            <p class="text-sm">
+              <span>10:03:33 AM</span> / <span>00:00:00:016</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyTheErrorMessage_WhenLoginWithWrongPassword</h5>
+<span class='badge badge-success'>09.16.2024 10:03:33 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:33 AM</span>
+<span class='badge badge-default'>00:00:00:016</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:33 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="8"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatResponseDoesnotContainToken_WhenUserLoginWithWrongPassword</p>
+            <p class="text-sm">
+              <span>10:03:33 AM</span> / <span>00:00:00:011</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatResponseDoesnotContainToken_WhenUserLoginWithWrongPassword</h5>
+<span class='badge badge-success'>09.16.2024 10:03:33 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:33 AM</span>
+<span class='badge badge-default'>00:00:00:011</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:33 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="9"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyErrorMessage_WhenTryToLoginForTheFifthWrongAttempt</p>
+            <p class="text-sm">
+              <span>10:03:33 AM</span> / <span>00:00:05:946</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">VerifyErrorMessage_WhenTryToLoginForTheFifthWrongAttempt</h5>
+<span class='badge badge-success'>09.16.2024 10:03:33 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:39 AM</span>
+<span class='badge badge-default'>00:00:05:946</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=9</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>10:03:39 AM</td>
+        <td>
+          Test failed: java.lang.AssertionError: expected [Dear User, Your Account is Blocked Due To Invalid Login Attemts, We Sent You Link To Your Register Email Please Update Your Password Or Contact Custome Care] but found [SQL Server blocked access to procedure 'dbo.sp_send_dbmail' of component 'Database Mail XPs' because this component is turned off as part of the security configuration for this server. A system administrator can enable the use of 'Database Mail XPs' by using sp_configure. For more information about enabling 'Database Mail XPs', search for 'Database Mail XPs' in SQL Server Books Online.]
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="10"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyTheErrorMessage_WhenLoginWithInactiveAccount</p>
+            <p class="text-sm">
+              <span>10:03:39 AM</span> / <span>00:00:00:810</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyTheErrorMessage_WhenLoginWithInactiveAccount</h5>
+<span class='badge badge-success'>09.16.2024 10:03:39 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:39 AM</span>
+<span class='badge badge-default'>00:00:00:810</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=10</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:39 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="11"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatResponseDoesnotContainToken_WhenLoginWithInactiveAccount</p>
+            <p class="text-sm">
+              <span>10:03:39 AM</span> / <span>00:00:00:009</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatResponseDoesnotContainToken_WhenLoginWithInactiveAccount</h5>
+<span class='badge badge-success'>09.16.2024 10:03:39 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:39 AM</span>
+<span class='badge badge-default'>00:00:00:009</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=11</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:39 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="12"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatTheAuthenticationFails_WhenLoginWithEmptyIqamaNo</p>
+            <p class="text-sm">
+              <span>10:03:39 AM</span> / <span>00:00:00:702</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatTheAuthenticationFails_WhenLoginWithEmptyIqamaNo</h5>
+<span class='badge badge-success'>09.16.2024 10:03:39 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:40 AM</span>
+<span class='badge badge-default'>00:00:00:702</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=12</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:40 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="13"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyTheErrorMessage_WhenLoginWithEmptyIqamaNo</p>
+            <p class="text-sm">
+              <span>10:03:40 AM</span> / <span>00:00:00:012</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">VerifyTheErrorMessage_WhenLoginWithEmptyIqamaNo</h5>
+<span class='badge badge-success'>09.16.2024 10:03:40 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:40 AM</span>
+<span class='badge badge-default'>00:00:00:012</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=13</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>10:03:40 AM</td>
+        <td>
+          Test failed: java.lang.AssertionError: expected [Required ID Number/password] but found [Padding is invalid and cannot be removed.]
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="14"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatAuthenticationFails_WhenLoginWithEmptyPassword</p>
+            <p class="text-sm">
+              <span>10:03:40 AM</span> / <span>00:00:00:700</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatAuthenticationFails_WhenLoginWithEmptyPassword</h5>
+<span class='badge badge-success'>09.16.2024 10:03:40 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:41 AM</span>
+<span class='badge badge-default'>00:00:00:700</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=14</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:41 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="15"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyTheErrorMessage_WhenLoginWithEmptyPassword</p>
+            <p class="text-sm">
+              <span>10:03:41 AM</span> / <span>00:00:00:015</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">VerifyTheErrorMessage_WhenLoginWithEmptyPassword</h5>
+<span class='badge badge-success'>09.16.2024 10:03:41 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:41 AM</span>
+<span class='badge badge-default'>00:00:00:015</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=15</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>10:03:41 AM</td>
+        <td>
+          Test failed: java.lang.AssertionError: expected [Required ID Number/password] but found [Padding is invalid and cannot be removed.]
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="16"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">Check_getMotorPolicies_AfterLoginSuccessfully</p>
+            <p class="text-sm">
+              <span>10:03:43 AM</span> / <span>00:00:00:770</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Check_getMotorPolicies_AfterLoginSuccessfully</h5>
+<span class='badge badge-success'>09.16.2024 10:03:43 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:43 AM</span>
+<span class='badge badge-default'>00:00:00:770</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=16</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:43 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="17"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">Check_getMedMalPolicies_AfterLoginSuccessfully</p>
+            <p class="text-sm">
+              <span>10:03:43 AM</span> / <span>00:00:00:784</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Check_getMedMalPolicies_AfterLoginSuccessfully</h5>
+<span class='badge badge-success'>09.16.2024 10:03:43 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:44 AM</span>
+<span class='badge badge-default'>00:00:00:784</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=17</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:44 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="18"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">Check_getTravelPolicies_AfterLoginSuccessfully</p>
+            <p class="text-sm">
+              <span>10:03:44 AM</span> / <span>00:00:00:822</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Check_getTravelPolicies_AfterLoginSuccessfully</h5>
+<span class='badge badge-success'>09.16.2024 10:03:44 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:45 AM</span>
+<span class='badge badge-default'>00:00:00:822</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=18</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:45 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="19"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">Check_getPolicyDashboardInfo_AfterLoginSuccessfully</p>
+            <p class="text-sm">
+              <span>10:03:45 AM</span> / <span>00:00:00:680</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Check_getPolicyDashboardInfo_AfterLoginSuccessfully</h5>
+<span class='badge badge-success'>09.16.2024 10:03:45 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:46 AM</span>
+<span class='badge badge-default'>00:00:00:680</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=19</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:46 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="20"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">Check_getDHPolicies_AfterLoginSuccessfully</p>
+            <p class="text-sm">
+              <span>10:03:46 AM</span> / <span>00:00:00:728</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Check_getDHPolicies_AfterLoginSuccessfully</h5>
+<span class='badge badge-success'>09.16.2024 10:03:46 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:47 AM</span>
+<span class='badge badge-default'>00:00:00:728</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=20</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:47 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="21"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">Check_getMotorProposals_AfterLoginSuccessfully</p>
+            <p class="text-sm">
+              <span>10:03:50 AM</span> / <span>00:00:03:125</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Check_getMotorProposals_AfterLoginSuccessfully</h5>
+<span class='badge badge-success'>09.16.2024 10:03:50 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:53 AM</span>
+<span class='badge badge-default'>00:00:03:125</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=21</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:53 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="22"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">Check_getTravelProposals_AfterLoginSuccessfully</p>
+            <p class="text-sm">
+              <span>10:03:53 AM</span> / <span>00:00:00:884</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Check_getTravelProposals_AfterLoginSuccessfully</h5>
+<span class='badge badge-success'>09.16.2024 10:03:53 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:54 AM</span>
+<span class='badge badge-default'>00:00:00:884</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=22</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:54 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="23"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">Check_getMedMalProposals_AfterLoginSuccessfully</p>
+            <p class="text-sm">
+              <span>10:03:54 AM</span> / <span>00:00:03:603</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Check_getMedMalProposals_AfterLoginSuccessfully</h5>
+<span class='badge badge-success'>09.16.2024 10:03:54 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:58 AM</span>
+<span class='badge badge-default'>00:00:03:603</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=23</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:58 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="24"
+          author=""
+          tag="SSO_Login"
+          device="">
+          <div class="test-detail">
+            <p class="name">Check_getDHProposals_AfterLoginSuccessfully</p>
+            <p class="text-sm">
+              <span>10:03:58 AM</span> / <span>00:00:00:706</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Check_getDHProposals_AfterLoginSuccessfully</h5>
+<span class='badge badge-success'>09.16.2024 10:03:58 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:03:59 AM</span>
+<span class='badge badge-default'>00:00:00:706</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=24</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Login</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:03:59 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="25"
+          author=""
+          tag="SSO_RefreshToken"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatLoginResponseBody_ContainsRefreshToken</p>
+            <p class="text-sm">
+              <span>10:04:00 AM</span> / <span>00:00:00:001</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatLoginResponseBody_ContainsRefreshToken</h5>
+<span class='badge badge-success'>09.16.2024 10:04:00 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:04:00 AM</span>
+<span class='badge badge-default'>00:00:00:001</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=25</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_RefreshToken</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:04:00 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="26"
+          author=""
+          tag="SSO_RefreshToken"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatRefreshTokenResponse_ContainsNewTokenAndNewRefreshToken</p>
+            <p class="text-sm">
+              <span>10:04:02 AM</span> / <span>00:00:02:386</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatRefreshTokenResponse_ContainsNewTokenAndNewRefreshToken</h5>
+<span class='badge badge-success'>09.16.2024 10:04:02 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:04:04 AM</span>
+<span class='badge badge-default'>00:00:02:386</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=26</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_RefreshToken</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:04:04 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="27"
+          author=""
+          tag="SSO_RefreshToken"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatNewlyGeneratedRefreshToken_CanBeUsedToGenerateNewToken</p>
+            <p class="text-sm">
+              <span>10:04:07 AM</span> / <span>00:00:03:972</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatNewlyGeneratedRefreshToken_CanBeUsedToGenerateNewToken</h5>
+<span class='badge badge-success'>09.16.2024 10:04:07 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:04:11 AM</span>
+<span class='badge badge-default'>00:00:03:972</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=27</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_RefreshToken</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:04:11 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="28"
+          author=""
+          tag="SSO_RefreshToken"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyDisplayedErrorMessage_WhenUsingSameRefreshToken_MoreThanOnce</p>
+            <p class="text-sm">
+              <span>10:04:12 AM</span> / <span>00:00:03:251</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyDisplayedErrorMessage_WhenUsingSameRefreshToken_MoreThanOnce</h5>
+<span class='badge badge-success'>09.16.2024 10:04:12 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:04:15 AM</span>
+<span class='badge badge-default'>00:00:03:251</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=28</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_RefreshToken</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:04:15 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="29"
+          author=""
+          tag="SSO_RefreshToken"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyDisplayedErrorMessage_WhenUsingRefreshToken_WithInvalidFormat</p>
+            <p class="text-sm">
+              <span>10:04:17 AM</span> / <span>00:00:01:043</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyDisplayedErrorMessage_WhenUsingRefreshToken_WithInvalidFormat</h5>
+<span class='badge badge-success'>09.16.2024 10:04:17 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:04:18 AM</span>
+<span class='badge badge-default'>00:00:01:043</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=29</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_RefreshToken</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:04:18 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="30"
+          author=""
+          tag="SSO_RefreshToken"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyDisplayedErrorMessage_WhenUsingRefreshToken_AfterLogout</p>
+            <p class="text-sm">
+              <span>10:04:21 AM</span> / <span>00:00:02:200</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyDisplayedErrorMessage_WhenUsingRefreshToken_AfterLogout</h5>
+<span class='badge badge-success'>09.16.2024 10:04:21 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:04:23 AM</span>
+<span class='badge badge-default'>00:00:02:200</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=30</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_RefreshToken</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:04:23 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="31"
+          author=""
+          tag="SSO_RefreshToken"
+          device="">
+          <div class="test-detail">
+            <p class="name">Check_GetMotorPolicies_UsingNewlyGeneratedToken_AfterRefreshToken</p>
+            <p class="text-sm">
+              <span>10:04:29 AM</span> / <span>00:00:03:287</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Check_GetMotorPolicies_UsingNewlyGeneratedToken_AfterRefreshToken</h5>
+<span class='badge badge-success'>09.16.2024 10:04:29 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:04:32 AM</span>
+<span class='badge badge-default'>00:00:03:287</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=31</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_RefreshToken</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:04:32 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="32"
+          author=""
+          tag="SSO_RefreshToken"
+          device="">
+          <div class="test-detail">
+            <p class="name">Check_GetMedMalPolicies_UsingNewlyGeneratedToken_AfterRefreshToken</p>
+            <p class="text-sm">
+              <span>10:04:35 AM</span> / <span>00:00:02:869</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Check_GetMedMalPolicies_UsingNewlyGeneratedToken_AfterRefreshToken</h5>
+<span class='badge badge-success'>09.16.2024 10:04:35 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:04:38 AM</span>
+<span class='badge badge-default'>00:00:02:869</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=32</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_RefreshToken</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:04:38 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="33"
+          author=""
+          tag="SSO_RefreshToken"
+          device="">
+          <div class="test-detail">
+            <p class="name">Check_GetTravelPolicies_UsingNewlyGeneratedToken_AfterRefreshToken</p>
+            <p class="text-sm">
+              <span>10:04:40 AM</span> / <span>00:00:02:865</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Check_GetTravelPolicies_UsingNewlyGeneratedToken_AfterRefreshToken</h5>
+<span class='badge badge-success'>09.16.2024 10:04:40 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:04:43 AM</span>
+<span class='badge badge-default'>00:00:02:865</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=33</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_RefreshToken</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:04:43 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="34"
+          author=""
+          tag="SSO_RefreshToken"
+          device="">
+          <div class="test-detail">
+            <p class="name">Check_getPolicyDashboardInfo_UsingNewlyGeneratedToken_AfterRefreshToken</p>
+            <p class="text-sm">
+              <span>10:04:44 AM</span> / <span>00:00:02:482</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Check_getPolicyDashboardInfo_UsingNewlyGeneratedToken_AfterRefreshToken</h5>
+<span class='badge badge-success'>09.16.2024 10:04:44 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:04:47 AM</span>
+<span class='badge badge-default'>00:00:02:482</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=34</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_RefreshToken</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:04:47 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="35"
+          author=""
+          tag="SSO_RefreshToken"
+          device="">
+          <div class="test-detail">
+            <p class="name">Check_GetMotorProposals_UsingNewlyGeneratedToken_AfterRefreshToken</p>
+            <p class="text-sm">
+              <span>10:04:49 AM</span> / <span>00:00:03:145</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Check_GetMotorProposals_UsingNewlyGeneratedToken_AfterRefreshToken</h5>
+<span class='badge badge-success'>09.16.2024 10:04:49 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:04:53 AM</span>
+<span class='badge badge-default'>00:00:03:145</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=35</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_RefreshToken</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:04:53 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="36"
+          author=""
+          tag="SSO_RefreshToken"
+          device="">
+          <div class="test-detail">
+            <p class="name">Check_getTravelProposals_UsingNewlyGeneratedToken_AfterRefreshToken</p>
+            <p class="text-sm">
+              <span>10:04:54 AM</span> / <span>00:00:02:682</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Check_getTravelProposals_UsingNewlyGeneratedToken_AfterRefreshToken</h5>
+<span class='badge badge-success'>09.16.2024 10:04:54 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:04:57 AM</span>
+<span class='badge badge-default'>00:00:02:682</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=36</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_RefreshToken</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:04:57 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="37"
+          author=""
+          tag="SSO_RefreshToken"
+          device="">
+          <div class="test-detail">
+            <p class="name">Check_getMedMalProposals_UsingNewlyGeneratedToken_AfterRefreshToken</p>
+            <p class="text-sm">
+              <span>10:04:58 AM</span> / <span>00:00:06:431</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Check_getMedMalProposals_UsingNewlyGeneratedToken_AfterRefreshToken</h5>
+<span class='badge badge-success'>09.16.2024 10:04:58 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:05 AM</span>
+<span class='badge badge-default'>00:00:06:431</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=37</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_RefreshToken</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:05 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="38"
+          author=""
+          tag="SSO_RefreshToken"
+          device="">
+          <div class="test-detail">
+            <p class="name">Check_getDHProposals_UsingNewlyGeneratedToken_AfterRefreshToken</p>
+            <p class="text-sm">
+              <span>10:05:07 AM</span> / <span>00:00:02:529</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">Check_getDHProposals_UsingNewlyGeneratedToken_AfterRefreshToken</h5>
+<span class='badge badge-success'>09.16.2024 10:05:07 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:09 AM</span>
+<span class='badge badge-default'>00:00:02:529</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=38</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_RefreshToken</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:09 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="39"
+          author=""
+          tag="SSO_Register"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatUserCanRegisterWith_ValidDataSuccessfully</p>
+            <p class="text-sm">
+              <span>10:05:09 AM</span> / <span>00:00:02:226</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatUserCanRegisterWith_ValidDataSuccessfully</h5>
+<span class='badge badge-success'>09.16.2024 10:05:09 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:12 AM</span>
+<span class='badge badge-default'>00:00:02:226</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=39</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Register</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:12 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="40"
+          author=""
+          tag="SSO_Register"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatRegNumberRetrievedInResponseBody_WhenUserRegisterSuccessfully</p>
+            <p class="text-sm">
+              <span>10:05:12 AM</span> / <span>00:00:00:016</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatRegNumberRetrievedInResponseBody_WhenUserRegisterSuccessfully</h5>
+<span class='badge badge-success'>09.16.2024 10:05:12 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:12 AM</span>
+<span class='badge badge-default'>00:00:00:016</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=40</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Register</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:12 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="41"
+          author=""
+          tag="SSO_Register"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyTheDisplayedErrorMessageWhenRegisterWithInvalidIDNumber_NotStartingWith1or2or7</p>
+            <p class="text-sm">
+              <span>10:05:12 AM</span> / <span>00:00:00:691</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyTheDisplayedErrorMessageWhenRegisterWithInvalidIDNumber_NotStartingWith1or2or7</h5>
+<span class='badge badge-success'>09.16.2024 10:05:12 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:12 AM</span>
+<span class='badge badge-default'>00:00:00:691</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=41</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Register</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:12 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="42"
+          author=""
+          tag="SSO_Register"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyTheDisplayedErrorMessageWhenRegisterWithInvalidIDNumber_LessThan10Digits</p>
+            <p class="text-sm">
+              <span>10:05:12 AM</span> / <span>00:00:00:702</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyTheDisplayedErrorMessageWhenRegisterWithInvalidIDNumber_LessThan10Digits</h5>
+<span class='badge badge-success'>09.16.2024 10:05:12 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:13 AM</span>
+<span class='badge badge-default'>00:00:00:702</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=42</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Register</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:13 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="43"
+          author=""
+          tag="SSO_Register"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyTheDisplayedErrorMessageWhenRegisterWithInvalidIDNumber_MoreThan10Digits</p>
+            <p class="text-sm">
+              <span>10:05:13 AM</span> / <span>00:00:01:061</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyTheDisplayedErrorMessageWhenRegisterWithInvalidIDNumber_MoreThan10Digits</h5>
+<span class='badge badge-success'>09.16.2024 10:05:13 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:14 AM</span>
+<span class='badge badge-default'>00:00:01:061</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=43</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Register</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:14 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="44"
+          author=""
+          tag="SSO_Register"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyTheDisplayedErrorMessageWhenRegisterWith_EmptyIDNumber</p>
+            <p class="text-sm">
+              <span>10:05:14 AM</span> / <span>00:00:00:680</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">VerifyTheDisplayedErrorMessageWhenRegisterWith_EmptyIDNumber</h5>
+<span class='badge badge-success'>09.16.2024 10:05:14 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:15 AM</span>
+<span class='badge badge-default'>00:00:00:680</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=44</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Register</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>10:05:15 AM</td>
+        <td>
+          Test failed: java.lang.AssertionError: expected [Required ID number] but found [ID Does Not Match With NIC Format]
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="45"
+          author=""
+          tag="SSO_Register"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyTheDisplayedErrorMessageWhenRegisterWith_DOBNotCorrectlyRelatedToTheIDNumber</p>
+            <p class="text-sm">
+              <span>10:05:15 AM</span> / <span>00:00:00:851</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">VerifyTheDisplayedErrorMessageWhenRegisterWith_DOBNotCorrectlyRelatedToTheIDNumber</h5>
+<span class='badge badge-success'>09.16.2024 10:05:15 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:16 AM</span>
+<span class='badge badge-default'>00:00:00:851</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=45</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Register</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>10:05:16 AM</td>
+        <td>
+          Test failed: java.lang.AssertionError: expected [The provided inputs does not match NIC records] but found [You Have Reached The Maximum Number Of Registration Attempts Please Try After 24 Hours]
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="46"
+          author=""
+          tag="SSO_Register"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyTheDisplayedErrorMessageWhenRegisterWith_EmptyDOB</p>
+            <p class="text-sm">
+              <span>10:05:16 AM</span> / <span>00:00:01:666</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyTheDisplayedErrorMessageWhenRegisterWith_EmptyDOB</h5>
+<span class='badge badge-success'>09.16.2024 10:05:16 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:17 AM</span>
+<span class='badge badge-default'>00:00:01:666</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=46</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Register</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:17 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="47"
+          author=""
+          tag="SSO_Register"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyTheDisplayedErrorMessageWhenRegisterWith_EmptyMobileNumber</p>
+            <p class="text-sm">
+              <span>10:05:17 AM</span> / <span>00:00:02:188</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">VerifyTheDisplayedErrorMessageWhenRegisterWith_EmptyMobileNumber</h5>
+<span class='badge badge-success'>09.16.2024 10:05:17 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:20 AM</span>
+<span class='badge badge-default'>00:00:02:188</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=47</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Register</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>10:05:20 AM</td>
+        <td>
+          Test failed: java.lang.AssertionError: expected [F] but found [S]
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="48"
+          author=""
+          tag="SSO_Register"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThat_SameMobileNumber_CannotBeUsedForMoreThanFiveRegisteredUsers</p>
+            <p class="text-sm">
+              <span>10:05:20 AM</span> / <span>00:00:01:628</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThat_SameMobileNumber_CannotBeUsedForMoreThanFiveRegisteredUsers</h5>
+<span class='badge badge-success'>09.16.2024 10:05:20 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:21 AM</span>
+<span class='badge badge-default'>00:00:01:628</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=48</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Register</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:21 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="49"
+          author=""
+          tag="SSO_Register"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyTheDisplayedErrorMessageWhenRegisterWith_EmptyEmail</p>
+            <p class="text-sm">
+              <span>10:05:21 AM</span> / <span>00:00:02:005</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">VerifyTheDisplayedErrorMessageWhenRegisterWith_EmptyEmail</h5>
+<span class='badge badge-success'>09.16.2024 10:05:21 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:23 AM</span>
+<span class='badge badge-default'>00:00:02:005</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=49</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Register</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>10:05:23 AM</td>
+        <td>
+          Test failed: java.lang.AssertionError: expected [Required Email] but found [Registration Failed! because this Email Already Existed]
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="50"
+          author=""
+          tag="SSO_Register"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThat_SameEmail_CannotBeUsedForMoreThanFiveRegisteredUsers</p>
+            <p class="text-sm">
+              <span>10:05:23 AM</span> / <span>00:00:00:804</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">VerifyThat_SameEmail_CannotBeUsedForMoreThanFiveRegisteredUsers</h5>
+<span class='badge badge-success'>09.16.2024 10:05:23 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:24 AM</span>
+<span class='badge badge-default'>00:00:00:804</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=50</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Register</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>10:05:24 AM</td>
+        <td>
+          Test failed: java.lang.AssertionError: expected [Registration Failed! because this Email Already Existed] but found [You Have Reached The Maximum Number Of Registration Attempts Please Try After 24 Hours]
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="51"
+          author=""
+          tag="SSO_Register"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatUserCannotRegisterWith_AccountAlreadyExist</p>
+            <p class="text-sm">
+              <span>10:05:24 AM</span> / <span>00:00:03:183</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatUserCannotRegisterWith_AccountAlreadyExist</h5>
+<span class='badge badge-success'>09.16.2024 10:05:24 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:27 AM</span>
+<span class='badge badge-default'>00:00:03:183</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=51</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Register</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:27 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="52"
+          author=""
+          tag="SSO_Register"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyTheStatusCodeWhenRegisterWith_AccountAlreadyExist</p>
+            <p class="text-sm">
+              <span>10:05:27 AM</span> / <span>00:00:00:001</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyTheStatusCodeWhenRegisterWith_AccountAlreadyExist</h5>
+<span class='badge badge-success'>09.16.2024 10:05:27 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:27 AM</span>
+<span class='badge badge-default'>00:00:00:001</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=52</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Register</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:27 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="53"
+          author=""
+          tag="SSO_Register"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyTheDisplayedErrorMessageWhenRegisterWith_AccountAlreadyExist</p>
+            <p class="text-sm">
+              <span>10:05:27 AM</span> / <span>00:00:00:007</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyTheDisplayedErrorMessageWhenRegisterWith_AccountAlreadyExist</h5>
+<span class='badge badge-success'>09.16.2024 10:05:27 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:27 AM</span>
+<span class='badge badge-default'>00:00:00:007</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=53</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Register</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:27 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="54"
+          author=""
+          tag="SSO_Logout"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatUserCan_LogoutSuccessfully</p>
+            <p class="text-sm">
+              <span>10:05:29 AM</span> / <span>00:00:00:877</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatUserCan_LogoutSuccessfully</h5>
+<span class='badge badge-success'>09.16.2024 10:05:29 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:30 AM</span>
+<span class='badge badge-default'>00:00:00:877</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=54</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Logout</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:30 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="55"
+          author=""
+          tag="SSO_Logout"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatUserCannotGet_MotorPolicies_AfterLogout</p>
+            <p class="text-sm">
+              <span>10:05:30 AM</span> / <span>00:00:00:732</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatUserCannotGet_MotorPolicies_AfterLogout</h5>
+<span class='badge badge-success'>09.16.2024 10:05:30 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:31 AM</span>
+<span class='badge badge-default'>00:00:00:732</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=55</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Logout</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:31 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="56"
+          author=""
+          tag="SSO_Logout"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatUserCannotGet_MedMalPolicies_AfterLogout</p>
+            <p class="text-sm">
+              <span>10:05:31 AM</span> / <span>00:00:01:027</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatUserCannotGet_MedMalPolicies_AfterLogout</h5>
+<span class='badge badge-success'>09.16.2024 10:05:31 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:32 AM</span>
+<span class='badge badge-default'>00:00:01:027</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=56</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Logout</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:32 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="57"
+          author=""
+          tag="SSO_Logout"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatUserCannotGet_TravelPolicies_AfterLogout</p>
+            <p class="text-sm">
+              <span>10:05:32 AM</span> / <span>00:00:00:716</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatUserCannotGet_TravelPolicies_AfterLogout</h5>
+<span class='badge badge-success'>09.16.2024 10:05:32 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:33 AM</span>
+<span class='badge badge-default'>00:00:00:716</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=57</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Logout</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:33 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="58"
+          author=""
+          tag="SSO_Logout"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatUserCannotGet_PolicyDashboardInfo_AfterLogout</p>
+            <p class="text-sm">
+              <span>10:05:33 AM</span> / <span>00:00:00:665</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatUserCannotGet_PolicyDashboardInfo_AfterLogout</h5>
+<span class='badge badge-success'>09.16.2024 10:05:33 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:33 AM</span>
+<span class='badge badge-default'>00:00:00:665</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=58</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Logout</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:33 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="59"
+          author=""
+          tag="SSO_Logout"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatUserCannotGet_PoliciesList_DH_AfterLogout</p>
+            <p class="text-sm">
+              <span>10:05:33 AM</span> / <span>00:00:00:812</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatUserCannotGet_PoliciesList_DH_AfterLogout</h5>
+<span class='badge badge-success'>09.16.2024 10:05:33 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:34 AM</span>
+<span class='badge badge-default'>00:00:00:812</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=59</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Logout</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:34 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="60"
+          author=""
+          tag="SSO_Logout"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatUserCannotGet_MotorProposals_AfterLogout</p>
+            <p class="text-sm">
+              <span>10:05:34 AM</span> / <span>00:00:00:678</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatUserCannotGet_MotorProposals_AfterLogout</h5>
+<span class='badge badge-success'>09.16.2024 10:05:34 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:35 AM</span>
+<span class='badge badge-default'>00:00:00:678</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=60</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Logout</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:35 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="61"
+          author=""
+          tag="SSO_Logout"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatUserCannotGet_TravelProposals_AfterLogout</p>
+            <p class="text-sm">
+              <span>10:05:35 AM</span> / <span>00:00:00:861</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatUserCannotGet_TravelProposals_AfterLogout</h5>
+<span class='badge badge-success'>09.16.2024 10:05:35 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:36 AM</span>
+<span class='badge badge-default'>00:00:00:861</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=61</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Logout</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:36 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="62"
+          author=""
+          tag="SSO_Logout"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatUserCannotGet_MedMalProposals_AfterLogout</p>
+            <p class="text-sm">
+              <span>10:05:36 AM</span> / <span>00:00:01:351</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatUserCannotGet_MedMalProposals_AfterLogout</h5>
+<span class='badge badge-success'>09.16.2024 10:05:36 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:37 AM</span>
+<span class='badge badge-default'>00:00:01:351</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=62</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Logout</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:37 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="63"
+          author=""
+          tag="SSO_Logout"
+          device="">
+          <div class="test-detail">
+            <p class="name">VerifyThatUserCannotGet_DHProposals_AfterLogout</p>
+            <p class="text-sm">
+              <span>10:05:37 AM</span> / <span>00:00:00:835</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">VerifyThatUserCannotGet_DHProposals_AfterLogout</h5>
+<span class='badge badge-success'>09.16.2024 10:05:37 AM</span>
+<span class='badge badge-danger'>09.16.2024 10:05:38 AM</span>
+<span class='badge badge-default'>00:00:00:835</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=63</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">SSO_Logout</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:05:38 AM</td>
+        <td>
+          Test passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="test-wrapper row view category-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Category</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">4</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>10</span>
+</span>
+<p class="name">SSO_Logout</p>
+<p class="duration text-sm">10 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>SSO_Logout</h4>
+<span status="pass" class='badge log pass-bg'>10 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:29 AM</td>
+<td>
+<a href="#" class="linked" test-id='54' id='54'>VerifyThatUserCan_LogoutSuccessfully</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:30 AM</td>
+<td>
+<a href="#" class="linked" test-id='55' id='55'>VerifyThatUserCannotGet_MotorPolicies_AfterLogout</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:31 AM</td>
+<td>
+<a href="#" class="linked" test-id='56' id='56'>VerifyThatUserCannotGet_MedMalPolicies_AfterLogout</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:32 AM</td>
+<td>
+<a href="#" class="linked" test-id='57' id='57'>VerifyThatUserCannotGet_TravelPolicies_AfterLogout</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:33 AM</td>
+<td>
+<a href="#" class="linked" test-id='58' id='58'>VerifyThatUserCannotGet_PolicyDashboardInfo_AfterLogout</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:33 AM</td>
+<td>
+<a href="#" class="linked" test-id='59' id='59'>VerifyThatUserCannotGet_PoliciesList_DH_AfterLogout</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:34 AM</td>
+<td>
+<a href="#" class="linked" test-id='60' id='60'>VerifyThatUserCannotGet_MotorProposals_AfterLogout</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:35 AM</td>
+<td>
+<a href="#" class="linked" test-id='61' id='61'>VerifyThatUserCannotGet_TravelProposals_AfterLogout</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:36 AM</td>
+<td>
+<a href="#" class="linked" test-id='62' id='62'>VerifyThatUserCannotGet_MedMalProposals_AfterLogout</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:37 AM</td>
+<td>
+<a href="#" class="linked" test-id='63' id='63'>VerifyThatUserCannotGet_DHProposals_AfterLogout</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>14</span>
+</span>
+<p class="name">SSO_RefreshToken</p>
+<p class="duration text-sm">14 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>SSO_RefreshToken</h4>
+<span status="pass" class='badge log pass-bg'>14 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:04:00 AM</td>
+<td>
+<a href="#" class="linked" test-id='25' id='25'>VerifyThatLoginResponseBody_ContainsRefreshToken</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:04:02 AM</td>
+<td>
+<a href="#" class="linked" test-id='26' id='26'>VerifyThatRefreshTokenResponse_ContainsNewTokenAndNewRefreshToken</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:04:07 AM</td>
+<td>
+<a href="#" class="linked" test-id='27' id='27'>VerifyThatNewlyGeneratedRefreshToken_CanBeUsedToGenerateNewToken</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:04:12 AM</td>
+<td>
+<a href="#" class="linked" test-id='28' id='28'>VerifyDisplayedErrorMessage_WhenUsingSameRefreshToken_MoreThanOnce</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:04:17 AM</td>
+<td>
+<a href="#" class="linked" test-id='29' id='29'>VerifyDisplayedErrorMessage_WhenUsingRefreshToken_WithInvalidFormat</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:04:21 AM</td>
+<td>
+<a href="#" class="linked" test-id='30' id='30'>VerifyDisplayedErrorMessage_WhenUsingRefreshToken_AfterLogout</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:04:29 AM</td>
+<td>
+<a href="#" class="linked" test-id='31' id='31'>Check_GetMotorPolicies_UsingNewlyGeneratedToken_AfterRefreshToken</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:04:35 AM</td>
+<td>
+<a href="#" class="linked" test-id='32' id='32'>Check_GetMedMalPolicies_UsingNewlyGeneratedToken_AfterRefreshToken</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:04:40 AM</td>
+<td>
+<a href="#" class="linked" test-id='33' id='33'>Check_GetTravelPolicies_UsingNewlyGeneratedToken_AfterRefreshToken</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:04:44 AM</td>
+<td>
+<a href="#" class="linked" test-id='34' id='34'>Check_getPolicyDashboardInfo_UsingNewlyGeneratedToken_AfterRefreshToken</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:04:49 AM</td>
+<td>
+<a href="#" class="linked" test-id='35' id='35'>Check_GetMotorProposals_UsingNewlyGeneratedToken_AfterRefreshToken</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:04:54 AM</td>
+<td>
+<a href="#" class="linked" test-id='36' id='36'>Check_getTravelProposals_UsingNewlyGeneratedToken_AfterRefreshToken</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:04:58 AM</td>
+<td>
+<a href="#" class="linked" test-id='37' id='37'>Check_getMedMalProposals_UsingNewlyGeneratedToken_AfterRefreshToken</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:07 AM</td>
+<td>
+<a href="#" class="linked" test-id='38' id='38'>Check_getDHProposals_UsingNewlyGeneratedToken_AfterRefreshToken</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>10</span>
+<span class='badge log badge-danger'>5</span>
+</span>
+<p class="name">SSO_Register</p>
+<p class="duration text-sm">15 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>SSO_Register</h4>
+<span status="pass" class='badge log pass-bg'>10 passed</span>
+<span status="fail" class='badge log badge-danger'>5 failed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:09 AM</td>
+<td>
+<a href="#" class="linked" test-id='39' id='39'>VerifyThatUserCanRegisterWith_ValidDataSuccessfully</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:12 AM</td>
+<td>
+<a href="#" class="linked" test-id='40' id='40'>VerifyThatRegNumberRetrievedInResponseBody_WhenUserRegisterSuccessfully</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:12 AM</td>
+<td>
+<a href="#" class="linked" test-id='41' id='41'>VerifyTheDisplayedErrorMessageWhenRegisterWithInvalidIDNumber_NotStartingWith1or2or7</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:12 AM</td>
+<td>
+<a href="#" class="linked" test-id='42' id='42'>VerifyTheDisplayedErrorMessageWhenRegisterWithInvalidIDNumber_LessThan10Digits</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:13 AM</td>
+<td>
+<a href="#" class="linked" test-id='43' id='43'>VerifyTheDisplayedErrorMessageWhenRegisterWithInvalidIDNumber_MoreThan10Digits</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>10:05:14 AM</td>
+<td>
+<a href="#" class="linked" test-id='44' id='44'>VerifyTheDisplayedErrorMessageWhenRegisterWith_EmptyIDNumber</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>10:05:15 AM</td>
+<td>
+<a href="#" class="linked" test-id='45' id='45'>VerifyTheDisplayedErrorMessageWhenRegisterWith_DOBNotCorrectlyRelatedToTheIDNumber</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:16 AM</td>
+<td>
+<a href="#" class="linked" test-id='46' id='46'>VerifyTheDisplayedErrorMessageWhenRegisterWith_EmptyDOB</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>10:05:17 AM</td>
+<td>
+<a href="#" class="linked" test-id='47' id='47'>VerifyTheDisplayedErrorMessageWhenRegisterWith_EmptyMobileNumber</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:20 AM</td>
+<td>
+<a href="#" class="linked" test-id='48' id='48'>VerifyThat_SameMobileNumber_CannotBeUsedForMoreThanFiveRegisteredUsers</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>10:05:21 AM</td>
+<td>
+<a href="#" class="linked" test-id='49' id='49'>VerifyTheDisplayedErrorMessageWhenRegisterWith_EmptyEmail</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>10:05:23 AM</td>
+<td>
+<a href="#" class="linked" test-id='50' id='50'>VerifyThat_SameEmail_CannotBeUsedForMoreThanFiveRegisteredUsers</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:24 AM</td>
+<td>
+<a href="#" class="linked" test-id='51' id='51'>VerifyThatUserCannotRegisterWith_AccountAlreadyExist</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:27 AM</td>
+<td>
+<a href="#" class="linked" test-id='52' id='52'>VerifyTheStatusCodeWhenRegisterWith_AccountAlreadyExist</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:05:27 AM</td>
+<td>
+<a href="#" class="linked" test-id='53' id='53'>VerifyTheDisplayedErrorMessageWhenRegisterWith_AccountAlreadyExist</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>20</span>
+<span class='badge log badge-danger'>4</span>
+</span>
+<p class="name">SSO_Login</p>
+<p class="duration text-sm">24 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>SSO_Login</h4>
+<span status="pass" class='badge log pass-bg'>20 passed</span>
+<span status="fail" class='badge log badge-danger'>4 failed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:28 AM</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>VerifyThatUserCanBeSuccessfullyAuthenticatedWith_ValidIqamaNoAndPassword</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:31 AM</td>
+<td>
+<a href="#" class="linked" test-id='2' id='2'>VerifyThatResponseContains_AuthenticationToken_WhenUserIsAuthenticatedSuccessfully</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:31 AM</td>
+<td>
+<a href="#" class="linked" test-id='3' id='3'>VerifyThatAuthenticationFails_WhenLoginWithWrongIqamaNo</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>10:03:32 AM</td>
+<td>
+<a href="#" class="linked" test-id='4' id='4'>VerifyTheErrorMessage_WhenLoginWithWrongIqamaNo</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:32 AM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='5'>VerifyThatResponseDoesnotContainToken_WhenLoginWithWrongIqamaNo</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:32 AM</td>
+<td>
+<a href="#" class="linked" test-id='6' id='6'>VerifyThatAuthenticationFails_WhenLoginWithWrongPassword</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:33 AM</td>
+<td>
+<a href="#" class="linked" test-id='7' id='7'>VerifyTheErrorMessage_WhenLoginWithWrongPassword</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:33 AM</td>
+<td>
+<a href="#" class="linked" test-id='8' id='8'>VerifyThatResponseDoesnotContainToken_WhenUserLoginWithWrongPassword</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>10:03:33 AM</td>
+<td>
+<a href="#" class="linked" test-id='9' id='9'>VerifyErrorMessage_WhenTryToLoginForTheFifthWrongAttempt</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:39 AM</td>
+<td>
+<a href="#" class="linked" test-id='10' id='10'>VerifyTheErrorMessage_WhenLoginWithInactiveAccount</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:39 AM</td>
+<td>
+<a href="#" class="linked" test-id='11' id='11'>VerifyThatResponseDoesnotContainToken_WhenLoginWithInactiveAccount</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:39 AM</td>
+<td>
+<a href="#" class="linked" test-id='12' id='12'>VerifyThatTheAuthenticationFails_WhenLoginWithEmptyIqamaNo</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>10:03:40 AM</td>
+<td>
+<a href="#" class="linked" test-id='13' id='13'>VerifyTheErrorMessage_WhenLoginWithEmptyIqamaNo</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:40 AM</td>
+<td>
+<a href="#" class="linked" test-id='14' id='14'>VerifyThatAuthenticationFails_WhenLoginWithEmptyPassword</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>10:03:41 AM</td>
+<td>
+<a href="#" class="linked" test-id='15' id='15'>VerifyTheErrorMessage_WhenLoginWithEmptyPassword</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:43 AM</td>
+<td>
+<a href="#" class="linked" test-id='16' id='16'>Check_getMotorPolicies_AfterLoginSuccessfully</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:43 AM</td>
+<td>
+<a href="#" class="linked" test-id='17' id='17'>Check_getMedMalPolicies_AfterLoginSuccessfully</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:44 AM</td>
+<td>
+<a href="#" class="linked" test-id='18' id='18'>Check_getTravelPolicies_AfterLoginSuccessfully</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:45 AM</td>
+<td>
+<a href="#" class="linked" test-id='19' id='19'>Check_getPolicyDashboardInfo_AfterLoginSuccessfully</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:46 AM</td>
+<td>
+<a href="#" class="linked" test-id='20' id='20'>Check_getDHPolicies_AfterLoginSuccessfully</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:50 AM</td>
+<td>
+<a href="#" class="linked" test-id='21' id='21'>Check_getMotorProposals_AfterLoginSuccessfully</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:53 AM</td>
+<td>
+<a href="#" class="linked" test-id='22' id='22'>Check_getTravelProposals_AfterLoginSuccessfully</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:54 AM</td>
+<td>
+<a href="#" class="linked" test-id='23' id='23'>Check_getMedMalProposals_AfterLoginSuccessfully</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>10:03:58 AM</td>
+<td>
+<a href="#" class="linked" test-id='24' id='24'>Check_getDHProposals_AfterLoginSuccessfully</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Sep 16, 2024 10:03:27 AM</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Sep 16, 2024 10:05:38 AM</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>54</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>9</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='85%'>
+<b>54</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='14%'><b>9</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='85%'><b>54</b> events passed</small></div>
+<div>
+<small data-tooltip='14%'><b>9</b> events failed,
+<b data-tooltip='%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"VerifyThatUserCanBeSuccessfullyAuthenticatedWith_ValidIqamaNoAndPassword":3.275,"VerifyThatResponseContains_AuthenticationToken_WhenUserIsAuthenticatedSuccessfully":0.027,"VerifyThatAuthenticationFails_WhenLoginWithWrongIqamaNo":0.76,"VerifyTheErrorMessage_WhenLoginWithWrongIqamaNo":0.016,"VerifyThatResponseDoesnotContainToken_WhenLoginWithWrongIqamaNo":0.012,"VerifyThatAuthenticationFails_WhenLoginWithWrongPassword":0.773,"VerifyTheErrorMessage_WhenLoginWithWrongPassword":0.016,"VerifyThatResponseDoesnotContainToken_WhenUserLoginWithWrongPassword":0.011,"VerifyErrorMessage_WhenTryToLoginForTheFifthWrongAttempt":5.946,"VerifyTheErrorMessage_WhenLoginWithInactiveAccount":0.81,"VerifyThatResponseDoesnotContainToken_WhenLoginWithInactiveAccount":0.009,"VerifyThatTheAuthenticationFails_WhenLoginWithEmptyIqamaNo":0.702,"VerifyTheErrorMessage_WhenLoginWithEmptyIqamaNo":0.012,"VerifyThatAuthenticationFails_WhenLoginWithEmptyPassword":0.7,"VerifyTheErrorMessage_WhenLoginWithEmptyPassword":0.015,"Check_getMotorPolicies_AfterLoginSuccessfully":0.77,"Check_getMedMalPolicies_AfterLoginSuccessfully":0.784,"Check_getTravelPolicies_AfterLoginSuccessfully":0.822,"Check_getPolicyDashboardInfo_AfterLoginSuccessfully":0.68,"Check_getDHPolicies_AfterLoginSuccessfully":0.728,"Check_getMotorProposals_AfterLoginSuccessfully":3.125,"Check_getTravelProposals_AfterLoginSuccessfully":0.884,"Check_getMedMalProposals_AfterLoginSuccessfully":3.603,"Check_getDHProposals_AfterLoginSuccessfully":0.706,"VerifyThatLoginResponseBody_ContainsRefreshToken":0.001,"VerifyThatRefreshTokenResponse_ContainsNewTokenAndNewRefreshToken":2.386,"VerifyThatNewlyGeneratedRefreshToken_CanBeUsedToGenerateNewToken":3.972,"VerifyDisplayedErrorMessage_WhenUsingSameRefreshToken_MoreThanOnce":3.251,"VerifyDisplayedErrorMessage_WhenUsingRefreshToken_WithInvalidFormat":1.043,"VerifyDisplayedErrorMessage_WhenUsingRefreshToken_AfterLogout":2.2,"Check_GetMotorPolicies_UsingNewlyGeneratedToken_AfterRefreshToken":3.287,"Check_GetMedMalPolicies_UsingNewlyGeneratedToken_AfterRefreshToken":2.869,"Check_GetTravelPolicies_UsingNewlyGeneratedToken_AfterRefreshToken":2.865,"Check_getPolicyDashboardInfo_UsingNewlyGeneratedToken_AfterRefreshToken":2.482,"Check_GetMotorProposals_UsingNewlyGeneratedToken_AfterRefreshToken":3.145,"Check_getTravelProposals_UsingNewlyGeneratedToken_AfterRefreshToken":2.682,"Check_getMedMalProposals_UsingNewlyGeneratedToken_AfterRefreshToken":6.431,"Check_getDHProposals_UsingNewlyGeneratedToken_AfterRefreshToken":2.529,"VerifyThatUserCanRegisterWith_ValidDataSuccessfully":2.226,"VerifyThatRegNumberRetrievedInResponseBody_WhenUserRegisterSuccessfully":0.016,"VerifyTheDisplayedErrorMessageWhenRegisterWithInvalidIDNumber_NotStartingWith1or2or7":0.691,"VerifyTheDisplayedErrorMessageWhenRegisterWithInvalidIDNumber_LessThan10Digits":0.702,"VerifyTheDisplayedErrorMessageWhenRegisterWithInvalidIDNumber_MoreThan10Digits":1.061,"VerifyTheDisplayedErrorMessageWhenRegisterWith_EmptyIDNumber":0.68,"VerifyTheDisplayedErrorMessageWhenRegisterWith_DOBNotCorrectlyRelatedToTheIDNumber":0.851,"VerifyTheDisplayedErrorMessageWhenRegisterWith_EmptyDOB":1.666,"VerifyTheDisplayedErrorMessageWhenRegisterWith_EmptyMobileNumber":2.188,"VerifyThat_SameMobileNumber_CannotBeUsedForMoreThanFiveRegisteredUsers":1.628,"VerifyTheDisplayedErrorMessageWhenRegisterWith_EmptyEmail":2.005,"VerifyThat_SameEmail_CannotBeUsedForMoreThanFiveRegisteredUsers":0.804,"VerifyThatUserCannotRegisterWith_AccountAlreadyExist":3.183,"VerifyTheStatusCodeWhenRegisterWith_AccountAlreadyExist":0.001,"VerifyTheDisplayedErrorMessageWhenRegisterWith_AccountAlreadyExist":0.007,"VerifyThatUserCan_LogoutSuccessfully":0.877,"VerifyThatUserCannotGet_MotorPolicies_AfterLogout":0.732,"VerifyThatUserCannotGet_MedMalPolicies_AfterLogout":1.027,"VerifyThatUserCannotGet_TravelPolicies_AfterLogout":0.716,"VerifyThatUserCannotGet_PolicyDashboardInfo_AfterLogout":0.665,"VerifyThatUserCannotGet_PoliciesList_DH_AfterLogout":0.812,"VerifyThatUserCannotGet_MotorProposals_AfterLogout":0.678,"VerifyThatUserCannotGet_TravelProposals_AfterLogout":0.861,"VerifyThatUserCannotGet_MedMalProposals_AfterLogout":1.351,"VerifyThatUserCannotGet_DHProposals_AfterLogout":0.835
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 category-container">
+<div class="card">
+<div class="card-header"><p>Tags</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Passed</th><th>Failed</th><th>Skipped</th><th>Others</th><th>Passed %</th></tr></thead><tbody>
+<tr>
+<td>SSO_Logout</td>
+<td>10</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>SSO_RefreshToken</td>
+<td>14</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>SSO_Register</td>
+<td>10</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+<td>66.667%</td>
+</tr>
+<tr>
+<td>SSO_Login</td>
+<td>20</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+<td>83.333%</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+<div class="col-lg-6 col-md-12 sysenv-container">
+<div class="card">
+<div class="card-header"><p>System/Environment</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+<tbody>
+<tr>
+<td>Environment</td>
+<td>SSO-LIMRA-UAT</td>
+</tr>
+<tr>
+<td>Tester</td>
+<td>Doaa Abdelfattah</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 54,
+failParent: 9,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 54,
+failEvents: 9,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 0
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ce8b10435bcbae260c334c0d0c6b61d2c19b6168/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

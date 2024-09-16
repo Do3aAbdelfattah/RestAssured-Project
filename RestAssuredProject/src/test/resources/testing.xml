@@ -1,0 +1,28 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="SSO Login">
+    <listeners>
+        <listener class-name="ExtentReportPackage.ExtentReportListener"/>
+    </listeners>
+    <test name="Login Test Cases">
+        <classes>
+            <class name="SSO_Endpoints.LoginTestCases"/>
+            <class name="LIMRA_Endpoints.getPolicies"/>
+            <class name="LIMRA_Endpoints.getProposals"/>
+        </classes>
+    </test>
+    <test name="Refresh Token Test Cases">
+         <classes>
+             <class name="SSO_Endpoints.RefreshTokenTestCases"/>
+         </classes>
+    </test>
+    <test name="Register Test Cases">
+        <classes>
+            <class name="SSO_Endpoints.RegisterTestCases"/>
+        </classes>
+    </test>
+    <test name="Logout Test Cases">
+         <classes>
+             <class name="SSO_Endpoints.LogoutTestCases"/>
+         </classes>
+    </test>
+</suite>
